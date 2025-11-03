@@ -1,0 +1,5 @@
+{
+  "name": "Lola's Custom Cake Designer",
+  "description": "An interactive e-commerce application that allows users to visually customize cakes in real-time, manage orders, and payments.",
+  "requestFramePermissions": []
+}
